@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="16dp"
+              android:background="#1A1A1A">
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manual Control"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+    <!-- D-Pad -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+        <!-- Forward -->
+        <Button
+                android:id="@+id/btn_forward"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:text="▲"
+                android:textSize="32sp"
+                android:backgroundTint="#4A90E2"/>
+
+        <!-- Left + Right row -->
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp">
+
+            <Button
+                    android:id="@+id/btn_left"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:text="◀"
+                    android:textSize="32sp"
+                    android:layout_marginEnd="108dp"
+                    android:backgroundTint="#4A90E2"/>
+
+            <Button
+                    android:id="@+id/btn_right"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:text="▶"
+                    android:textSize="32sp"
+                    android:backgroundTint="#4A90E2"/>
+        </LinearLayout>
+
+        <!-- Backward -->
+        <Button
+                android:id="@+id/btn_backward"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:text="▼"
+                android:textSize="32sp"
+                android:backgroundTint="#4A90E2"/>
+    </LinearLayout>
+
+    <!-- STOP button - big and red for emergency use -->
+    <Button
+            android:id="@+id/btn_stop"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="STOP"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#E74C3C"/>
+
+    <!-- LED controls -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+        <Button
+                android:id="@+id/btn_led_on"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="LED ON"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#50C878"/>
+
+        <Button
+                android:id="@+id/btn_led_off"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="LED OFF"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#E74C3C"/>
+    </LinearLayout>
+</LinearLayout>
